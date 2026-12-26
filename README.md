@@ -3,7 +3,9 @@
 # AG2R — Antigravity 2.0 Remote
 
 > [!IMPORTANT]
-> **This project has been sunset.** Antigravity now includes a built-in [Remote Control](https://antigravity.google/remote) feature. AG2R is no longer maintained — use the official remote instead. Thank you to everyone who used it! ☕
+> **This project has been sunset.** Antigravity now includes a built-in [Remote Control](https://antigravity.google/remote) feature, so AG2R is no longer needed or maintained — use the official remote instead.
+>
+> **Final community snapshot (June – December 2026):** Before native remote support shipped, **600+ developers** ran AG2R across **8,600+ remote coding sessions** — sending **16,100+ mobile prompts**, reviewing **9,800+ artifacts**, and receiving **9,500+ push notifications** from their phones, completely free and open source. Thank you to everyone who used, starred, and forked it! ☕
 
 [![Antigravity Compatibility](https://img.shields.io/badge/Last_tested_with_Antigravity-v2.3.1-blue?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48dGV4dCB4PSIyIiB5PSIxMyIgZm9udC1zaXplPSIxMyI+8J+aqDwvdGV4dD48L3N2Zz4=)](https://antigravity.google/releases) <sub>Not working? See [Branching Strategy](#-branching-strategy)</sub>
 
